@@ -15,6 +15,54 @@
    <text>
       <body>
          <listPerson>
+            <person xml:id="patera-adolf">
+               <persName>
+                  <forename>Adolf</forename>
+                  <surname>Patera</surname>
+               </persName>
+               <birth>
+                  <date when="1819-07-11">11.07.1819</date>
+                  <placeName>Wien</placeName>
+               </birth>
+               <death>
+                  <date when="1894-06-26">26.06.1894</date>
+                  <placeName>Teschen</placeName></death>
+               <occupation>Chemiker</occupation>
+               <occupation>Monatist</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/117687030</idno>
+            </person>
+            <person xml:id="poppig-eduard-friedrich">
+               <persName>
+                  <forename>Eduard Friedrich</forename>
+                  <addName>Dr. phil.</addName>
+                  <surname>Pöppig</surname>
+               </persName>
+               <birth>
+                  <date when="1798-07-16">16.07.1798</date>
+                  <placeName>Plauen</placeName>
+               </birth>
+               <death>
+                  <date when="1868-09-04">04.09.1868</date>
+                  <placeName>Wahren bei Leipzig</placeName></death>
+               <occupation>Botaniker</occupation>
+               <occupation>Geograph</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/119551853</idno>
+            </person>
+            <person xml:id="berzelius-elisabeth">
+               <persName>
+                  <forename>Elisabeth</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Berzelius, geb. Poppius</surname>
+               </persName>
+               <birth>
+                  <date when="1811-04-25">25.04.1811</date>
+               </birth>
+               <death>
+                  <date when="1884-02-27">27.02.1884</date>
+               </death>
+               <occupation>Ehefrau von Jöns Jacob Berzelius (seit 1835)</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/116150548</idno>
+            </person>
             <person xml:id="botzenhart-roman">
                <persName>
                   <forename>Roman</forename>
@@ -54,7 +102,8 @@
                   <forename>(Friedrich) August</forename>
                   <surname>Neumeyer</surname>
                </persName>
-               <occupation>expedierender Sekretär der kgl. bayr. Akademie der Wissenschaften in Wien (April 1849)</occupation>
+               <occupation>expedierender Sekretär der kgl. bayr. Akademie der Wissenschaften in Wien
+                  (April 1849)</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1270754939</idno>
             </person>
             <person xml:id="thinnfeld-ferdinand">
@@ -129,13 +178,13 @@
                   <forename>NN</forename>
                   <surname>Rusch</surname>
                </persName>
-               <birth>
-               </birth>
-               <death>
-               </death>
+               <birth> </birth>
+               <death> </death>
                <occupation>Mechaniker in Wien (1848)</occupation>
                <occupation>Konnte nicht sicher identifiziert werden.</occupation>
-               <occupation>Vielleicht der Schlossergehilfe Andreas RUSCH (* 1. Aug. 1820 Lauterach/Vorarlberg, oo 24. April 1854 Wien/Neulerchenfeld, 16. Bez., + 31. Dez. 1878 Wien/St. Elisabeth, 4. Bez.)?</occupation>
+               <occupation>Vielleicht der Schlossergehilfe Andreas RUSCH (* 1. Aug. 1820
+                  Lauterach/Vorarlberg, oo 24. April 1854 Wien/Neulerchenfeld, 16. Bez., + 31. Dez.
+                  1878 Wien/St. Elisabeth, 4. Bez.)?</occupation>
             </person>
             <person xml:id="schwarzenberg-felix">
                <persName>
@@ -215,7 +264,8 @@
                <death>
                   <date when="1875-12-25">25.12.1875</date>
                   <placeName>Mödling</placeName></death>
-               <occupation>k.k. Unterleutnant (1826 anläßlich seiner Eheschließung in Mödling)</occupation>
+               <occupation>k.k. Unterleutnant (1826 anläßlich seiner Eheschließung in
+                  Mödling)</occupation>
                <occupation>Entomologe</occupation>
                <occupation>Bürgermeister in Mödling/NÖ (1848-1861)</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1192805763</idno>
@@ -252,9 +302,11 @@
                   <placeName>Preßburg</placeName></death>
                <occupation>Geologe</occupation>
                <occupation>Mineraloge</occupation>
-               <occupation>Professor für Mineralogie, Geologe u. Palänotologie an der Berg- und Forstakademie in Schemnitz (1847)</occupation>
+               <occupation>Professor für Mineralogie, Geologe u. Palänotologie an der Berg- und
+                  Forstakademie in Schemnitz (1847)</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1025884469</idno>
-            </person><person xml:id="morlot-adolph">
+            </person>
+            <person xml:id="morlot-adolph">
                <persName>
                   <forename>(Karl) Adolph</forename>
                   <nameLink>von</nameLink>
@@ -320,8 +372,10 @@
                </death>
                <occupation>Benediktinermönch</occupation>
                <occupation>Lehrer am Gymnasium in Klattau</occupation>
-               <occupation>zunächst provisorischer (Dez. 1854), dann Direktor des katholischen Gymnasiums in Neusohl (1857-1862)</occupation>
-               <occupation>Direktor des Gymnasiums in Neuhaus (1862 bis zur Pensionierung 1875)</occupation>
+               <occupation>zunächst provisorischer (Dez. 1854), dann Direktor des katholischen
+                  Gymnasiums in Neusohl (1857-1862)</occupation>
+               <occupation>Direktor des Gymnasiums in Neuhaus (1862 bis zur Pensionierung
+                  1875)</occupation>
             </person>
             <person xml:id="zeuschner-ludwig">
                <persName>
@@ -346,6 +400,7 @@
             <person xml:id="heufler-ludwig">
                <persName>
                   <forename>Ludwig</forename>
+                  <addName>Freiherr von</addName>
                   <nameLink>von (Ritter, seit 1865 Freiherr)</nameLink>
                   <surname>Heufler (von Hohenbühel)</surname>
                </persName>
@@ -393,7 +448,8 @@
                   <date when="1858-07-07">07.07.1858</date>
                   <placeName>Heidelberg</placeName></death>
                <occupation>Philosoph</occupation>
-               <occupation>Professor für Sanskrit an der Universität Heidelberg (ab 1850)</occupation>
+               <occupation>Professor für Sanskrit an der Universität Heidelberg (ab
+                  1850)</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116595957</idno>
             </person>
             <person xml:id="krausler-johann">
@@ -406,14 +462,14 @@
                   <date>1852</date>
                </death>
                <occupation>Direktor der Universitätsbibliothek Graz (1833-1852)</occupation>
-               </person>
+            </person>
             <person xml:id="thal-james">
                <persName>
                   <forename>James</forename>
                   <surname>Thal</surname>
                </persName>
                <occupation>k.k. Generalkonsul in St. Petersburg (erw. 1849-1856)</occupation>
-               </person>
+            </person>
             <person xml:id="heller-carl">
                <persName>
                   <forename>Carl (Bartholomäus)</forename>
@@ -436,7 +492,8 @@
             <person xml:id="berzelius-jöns-jakob">
                <persName>
                   <forename>Jöns Jakob</forename>
-                  <nameLink>von (ab 1818)</nameLink><surname>Berzelius</surname>
+                  <nameLink>von (ab 1818)</nameLink>
+                  <surname>Berzelius</surname>
                </persName>
                <birth>
                   <date when="1779-08-20">20.08.1779</date>
@@ -515,7 +572,7 @@
                </persName>
                <birth>
                   <date>ca. 2. Hälfte des 8. Jahrhunderts v. Chr.</date>
-                  </birth>
+               </birth>
                <death>
                   <date>ca. 1. Hälfte des 7. Jahrhunderts v. Chr.</date>
                </death>
@@ -545,7 +602,7 @@
                <occupation>Mineraloge</occupation>
                <occupation>Kristallograph</occupation>
                <occupation>Foreign Secretary der Royal Society of London (1852-1873)</occupation>
-               <idno subtype="GND" type="URL">https://d-nb.info/gnd/117043842</idno>            
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/117043842</idno>
             </person>
             <person xml:id="muller-johann-georg-friedrich">
                <persName>
@@ -554,7 +611,7 @@
                </persName>
                <birth>
                   <date>1804</date>
-                  </birth>
+               </birth>
                <death>
                   <date>1870</date>
                </death>
@@ -604,7 +661,8 @@
                <death>
                   <date when="1855-06-27">27.06.1855</date>
                   <placeName>Wien</placeName></death>
-               <occupation>Buchdrucker (druckte Hammer-Purgstalls "Fundgruben des Orients"</occupation>
+               <occupation>Buchdrucker (druckte Hammer-Purgstalls "Fundgruben des
+                  Orients"</occupation>
                <occupation>Buchhändler</occupation>
             </person>
             <person xml:id="schaumburg-konrad-friedrich">
@@ -9373,7 +9431,7 @@
                <occupation>Orientalist</occupation>
                <occupation>Linguist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116191171</idno>
-               </person>
+            </person>
             <person xml:id="dukes-leopold">
                <persName>
                   <surname>Dukes</surname>
@@ -9391,13 +9449,13 @@
                <occupation>Literarhistoriker</occupation>
                <occupation>Schriftsteller</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116243678</idno>
-               </person>
+            </person>
             <person xml:id="egner-von-krudt-johann">
                <persName>
                   <surname>Egner von Krudt</surname>
                   <forename>Johann</forename>
                </persName>
-               </person>
+            </person>
             <person xml:id="esterhazy-georg">
                <persName>
                   <surname>Esterhazy</surname>
@@ -9414,7 +9472,7 @@
                </death>
                <occupation>Diplomat</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/117513067</idno>
-               </person>
+            </person>
             <person xml:id="fadinger-stephan">
                <persName>
                   <surname>Fadinger</surname>
@@ -9423,7 +9481,8 @@
                <birth>
                   <date>um 1585</date>
                   <placeName>Parz</placeName>
-               </birth><death>
+               </birth>
+               <death>
                   <date when="1626-07-05">05.07.1626</date>
                   <placeName>Ebelsberg bei Linz</placeName>
                </death>
@@ -9446,7 +9505,7 @@
                <occupation>Schriftsteller</occupation>
                <occupation>Kaufmann</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/143674439</idno>
-               </person>
+            </person>
             <person xml:id="fuss-paul-heinrich">
                <persName>
                   <surname>Fuss</surname>
@@ -9455,7 +9514,7 @@
                <birth>
                   <date when="1797-06-01">01.06.1797</date>
                   <placeName>St. Petersburg</placeName>
-                  </birth>
+               </birth>
                <death>
                   <date when="1855-01-24">24.01.1855</date>
                   <placeName>St. Petersburg</placeName>
@@ -9464,7 +9523,7 @@
                <occupation>Mathematiker</occupation>
                <occupation>Staatsrat</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116878967</idno>
-               </person>
+            </person>
             <person xml:id="neigebaur-johann-daniel-ferdinand">
                <persName>
                   <surname>Neigebaur</surname>
@@ -9483,7 +9542,7 @@
                <occupation>Publizist</occupation>
                <occupation>Schriftsteller</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/100219756</idno>
-               </person>
+            </person>
             <person xml:id="goethe-johann-wolfgang">
                <persName>
                   <surname>Goethe</surname>
@@ -9506,7 +9565,7 @@
                <occupation>Maler</occupation>
                <occupation>Theaterintendant</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118540238</idno>
-               </person>
+            </person>
             <person xml:id="gutman-n-sthal-benevuti-ludwig">
                <persName>
                   <surname>Gutman(n)sthal(-Benevuti)</surname>
@@ -9522,7 +9581,7 @@
                   <date when="1890-10-08">08.10.1890</date>
                   <placeName>Graz</placeName>
                </death>
-               </person>
+            </person>
             <person xml:id="heider-moriz">
                <persName>
                   <surname>Heider</surname>
@@ -9540,7 +9599,7 @@
                </death>
                <occupation>Zahnarzt</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/135688388</idno>
-               </person>
+            </person>
             <person xml:id="hermann-carl-friedrich">
                <persName>
                   <surname>Hermann</surname>
@@ -9557,25 +9616,6 @@
                <occupation>Klassischer Philologe</occupation>
                <occupation>Archäologe</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116739517</idno>
-               </person>
-            <person xml:id="hohenbuhel-heufler-zu-rasen-ludwig">
-               <persName>
-                  <surname>Hohenbühel (Heufler zu Rasen)</surname>
-                  <addName>Freiherr von</addName>
-                  <nameLink>von</nameLink>
-                  <forename>Ludwig</forename>
-               </persName>
-               <birth>
-                  <date when="1817-08-26">26. 08. 1817</date>
-                  <placeName>Innsbruck</placeName>
-               </birth>
-               <death>
-                  <date when="1885-06-08">08. 06. 1885</date>
-                  <placeName>Hall in Tirol</placeName>
-               </death>
-               <occupation>Jurist</occupation>
-               <occupation>Botaniker</occupation>
-               <idno subtype="GND" type="URL">https://d-nb.info/gnd/116953462</idno>
             </person>
             <person xml:id="holzl-franz">
                <persName>
@@ -9593,7 +9633,7 @@
                <occupation>Librettist</occupation>
                <occupation>Beamter in der kaiserlichen Kabinettskanzlei</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/104646373X</idno>
-               </person>
+            </person>
             <person xml:id="kaempf-saul-isaac">
                <persName>
                   <surname>Kaempf</surname>
@@ -9611,7 +9651,7 @@
                <occupation>Orientalist</occupation>
                <occupation>Rabbiner</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/10259466X</idno>
-               </person>
+            </person>
             <person xml:id="klemm-gustav-friedrich">
                <persName>
                   <surname>Klemm</surname>
@@ -9652,17 +9692,17 @@
                </persName>
                <birth>
                   <date when="1794-03-14">14.03.1794</date>
-                  <placeName>Wien</placeName>   
+                  <placeName>Wien</placeName>
                </birth>
                <death>
                   <date when="1859-06-18">18.06.1859</date>
-                  <placeName>Wien</placeName>   
+                  <placeName>Wien</placeName>
                </death>
                <occupation>Finanzbeamter</occupation>
                <occupation>Jurist</occupation>
                <occupation>Ministerialrat</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/136522025</idno>
-               </person>
+            </person>
             <person xml:id="krusenstern-adam-johann">
                <persName>
                   <surname>Krusenstern</surname>
@@ -9709,7 +9749,7 @@
                   <placeName>Hochfeld/Siebenbürgen</placeName></birth>
                <death>
                   <date when="1881-02-27">27.02.1881</date>
-                  <placeName>Bukarest</placeName> 
+                  <placeName>Bukarest</placeName>
                </death>
                <occupation>Sprachwissenschaftler</occupation>
                <occupation>Historiker</occupation>
@@ -9734,7 +9774,7 @@
                <occupation>Paläograf</occupation>
                <occupation>Linguist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1020050411</idno>
-               </person>
+            </person>
             <person xml:id="mas-latrie-comte-de-jacques-marie-joseph-louis">
                <persName>
                   <surname>Mas-Latrie, Comte de</surname>
@@ -9769,7 +9809,7 @@
                <occupation>Archäologe</occupation>
                <occupation>Germanist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/117135720</idno>
-               </person>
+            </person>
             <person xml:id="naumann-robert">
                <persName>
                   <surname>Naumann</surname>
@@ -9788,7 +9828,7 @@
                <occupation>Bibliothekar</occupation>
                <occupation>Gymnasiallehrer</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/104274212</idno>
-               </person>
+            </person>
             <person xml:id="pezolt-petzoldt-pezoldt-georg">
                <persName>
                   <surname>Pezolt (Petzoldt, Pezoldt)</surname>
@@ -9843,7 +9883,7 @@
                <occupation>Archäologe</occupation>
                <occupation>Kirchenhistoriker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116189452</idno>
-               </person>
+            </person>
             <person xml:id="pohl-josef">
                <persName>
                   <surname>Pohl</surname>
@@ -9858,7 +9898,7 @@
                </death>
                <occupation>Chemiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/117688045</idno>
-               </person>
+            </person>
             <person xml:id="prangner-matthaus-p-engelbert-osb">
                <persName>
                   <surname>Prangner</surname>
@@ -9903,7 +9943,7 @@
                   <date when="1388-07-01">1388</date>
                </birth>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/119014556</idno>
-               </person>
+            </person>
             <person xml:id="zytphen-wilhelm-frederik">
                <persName>
                   <surname>Zytphen</surname>
@@ -9916,7 +9956,7 @@
                <death>
                   <date when="1880-07-01">1880</date>
                </death>
-               </person>
+            </person>
             <person xml:id="weber-ludwig">
                <persName>
                   <surname>Weber</surname>
@@ -10039,8 +10079,8 @@
                   <date when="1884-11-18">18.11.1884</date>
                   <placeName>Jabłonica Ruska</placeName>
                </death>
-            <occupation>Linguist</occupation>
-            <idno subtype="GND" type="URL">https://d-nb.info/gnd/1157581226</idno>
+               <occupation>Linguist</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/1157581226</idno>
             </person>
             <person xml:id="wickenhauser-franz-adolf">
                <persName>
@@ -10074,7 +10114,7 @@
                </death>
                <occupation>Jurist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/131892584</idno>
-               </person>
+            </person>
             <person xml:id="hummelauer-karl-hermann-joachim">
                <persName>
                   <surname>Hummelauer</surname>
@@ -10089,7 +10129,7 @@
                   <date when="1874-04-13">13.04.1874</date>
                   <placeName>Feldkirch</placeName>
                </death>
-               </person>
+            </person>
             <person xml:id="jel-l-acic-von-buzim-josef">
                <persName>
                   <surname>Jel(l)ačić von Bužim</surname>
@@ -10122,7 +10162,7 @@
                </death>
                <occupation>Politiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1045031860</idno>
-               </person>
+            </person>
             <person xml:id="resid-pascha-mustafa">
                <persName>
                   <surname>Reşid Pascha</surname>
@@ -10156,7 +10196,7 @@
                </death>
                <occupation>Historiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/119388464</idno>
-               </person>
+            </person>
             <person xml:id="dieterici-friedrich-heinrich">
                <persName>
                   <surname>Dieterici</surname>
@@ -10173,7 +10213,7 @@
                <occupation>Orientalist</occupation>
                <occupation>Arabist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116112093</idno>
-               </person>
+            </person>
             <person xml:id="salm-reifferscheidt-hugo-karl-eduard">
                <persName>
                   <surname>Salm-Reifferscheidt</surname>
@@ -10532,7 +10572,7 @@
                <occupation>Schriftsteller</occupation>
                <occupation>Lehrer</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/127650881</idno>
-               </person>
+            </person>
             <person xml:id="seligmann-franz-romeo">
                <persName>
                   <surname>Seligmann</surname>
@@ -10548,7 +10588,7 @@
                </death>
                <occupation>Arzt</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/11765633X</idno>
-               </person>
+            </person>
             <person xml:id="roschmann-anton">
                <persName>
                   <surname>Roschmann</surname>
@@ -10565,7 +10605,7 @@
                <occupation>Historiker</occupation>
                <occupation>Bibliothekar</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116608870</idno>
-               </person>
+            </person>
             <person xml:id="mendelssohn-mendelsohn-moses">
                <persName>
                   <surname>Mendelssohn/Mendelsohn</surname>
@@ -10582,7 +10622,7 @@
                <occupation>Philosoph</occupation>
                <occupation>Literaturwissenschaftler</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118580744</idno>
-               </person>
+            </person>
             <person xml:id="gorres-guido-moriz">
                <persName>
                   <surname>Görres</surname>
@@ -10599,7 +10639,7 @@
                <occupation>Publizist</occupation>
                <occupation>Schriftsteller</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116729228</idno>
-               </person>
+            </person>
             <person xml:id="gewold-gewald-christoph">
                <persName>
                   <surname>Gewold/Gewald</surname>
@@ -10843,13 +10883,9 @@
                   <date when="1882-08-21">21.08.1882</date>
                   <placeName>Baden</placeName>
                </death>
-               <occupation code="#3658" scheme="#apis_vocabularies/professiontype/"
-                  >Bibliothekar</occupation>
-               <occupation code="#3722" scheme="#apis_vocabularies/professiontype/"
-                  >Fotograf</occupation>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50515/</idno>
+               <occupation>Bibliothekar</occupation>
+               <occupation>Fotograf</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/137361718</idno>
-               <idno type="paas">50515</idno>
             </person>
             <person xml:id="mencke-n-johann-burchard-burkhard">
                <persName>
@@ -11480,7 +11516,7 @@
                <occupation>Archäologe</occupation>
                <occupation>Heraldiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116023260</idno>
-               </person>
+            </person>
             <person xml:id="hofmann-konrad">
                <persName>
                   <surname>Hofmann</surname>
@@ -11615,7 +11651,7 @@
                </death>
                <occupation>Historiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118824651</idno>
-               </person>
+            </person>
             <person xml:id="thomas-edward">
                <persName>
                   <surname>Thomas</surname>
@@ -11648,7 +11684,7 @@
                <occupation>Archivar</occupation>
                <occupation>Altertumswissenschaftler</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/10417806X</idno>
-               </person>
+            </person>
             <person xml:id="cesarini-giuliano">
                <persName>
                   <surname>Cesarini</surname>
@@ -11682,7 +11718,7 @@
                </death>
                <occupation>Diplomat</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/139519181</idno>
-               </person>
+            </person>
             <person xml:id="philon-von-alexandria">
                <persName>
                   <surname>von Alexandria</surname>
@@ -11727,7 +11763,7 @@
                   <date when="1575-08-14">14.08.1575</date>
                   <placeName>Madrid</placeName>
                </death>
-               </person>
+            </person>
             <person xml:id="staffler-johann-jakob">
                <persName>
                   <surname>Staffler</surname>
@@ -11818,7 +11854,7 @@
                <occupation>Seefahrer</occupation>
                <occupation>Entdecker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/11872651X</idno>
-               </person>
+            </person>
             <person xml:id="fenicia-salvatore">
                <persName>
                   <surname>Fenicia</surname>
@@ -11914,7 +11950,7 @@
                <occupation>Autor</occupation>
                <occupation>Klerus</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1099094933</idno>
-               </person>
+            </person>
             <person xml:id="spinoza-baruch">
                <persName>
                   <surname>Spinoza</surname>
@@ -11932,7 +11968,7 @@
                <occupation>Philosoph</occupation>
                <occupation>Augenoptiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118616242</idno>
-               </person>
+            </person>
             <person xml:id="sanudo-marino">
                <persName>
                   <surname>Sanudo</surname>
@@ -11947,7 +11983,7 @@
                   <placeName>Venedig</placeName>
                </death>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/11897002X</idno>
-               </person>
+            </person>
             <person xml:id="palmer-aaron-haight">
                <persName>
                   <surname>Palmer</surname>
@@ -11978,7 +12014,7 @@
                </death>
                <occupation>Mediziner</occupation>
                <occupation>Agrarwissenschaftler</occupation>
-               </person>
+            </person>
             <person xml:id="kewall-benjamin">
                <persName>
                   <surname>Kewall</surname>
@@ -12046,7 +12082,7 @@
                <occupation>Diplomat</occupation>
                <occupation>Beamter</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/1016848706</idno>
-               </person>
+            </person>
             <person xml:id="paleario-aonio">
                <persName>
                   <surname>Paleario</surname>
@@ -12100,7 +12136,7 @@
                <occupation>Historiker</occupation>
                <occupation>Diplomat</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116153687</idno>
-               </person>
+            </person>
             <person xml:id="mone-franz-joseph">
                <persName>
                   <surname>Mone</surname>
@@ -12621,8 +12657,7 @@
                   <date when="1824-05-25">25.05.1824</date>
                   <placeName>Linz</placeName>
                </birth>
-               <occupation>oö Landschaftsarchiv- und Registraturpraktikant in Linz
-                  (1850)
+               <occupation>oö Landschaftsarchiv- und Registraturpraktikant in Linz (1850)
                </occupation>
             </person>
             <person xml:id="mesgnien-meninski-franz">
@@ -12678,7 +12713,7 @@
                </death>
                <occupation>Botaniker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116464291</idno>
-               </person>
+            </person>
             <person xml:id="haidinger">
                <persName>
                   <surname>Haidinger</surname>
@@ -12722,7 +12757,7 @@
                <occupation>Geodät</occupation>
                <occupation>Erfinder</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/119533049</idno>
-               </person>
+            </person>
             <person xml:id="burg-von-adam">
                <persName>
                   <surname>Burg</surname>
@@ -13696,7 +13731,7 @@
                <occupation>Unternehmer</occupation>
                <occupation>Erfinder</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/11900755X</idno>
-               </person>
+            </person>
             <person xml:id="rose-heinrich">
                <persName>
                   <surname>Rose</surname>
@@ -13713,7 +13748,7 @@
                <occupation>Chemiker</occupation>
                <occupation>Apotheker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118602640</idno>
-               </person>
+            </person>
             <person xml:id="grunert-johann-august">
                <persName>
                   <surname>Grunert</surname>
@@ -13730,7 +13765,7 @@
                <occupation>Physiker</occupation>
                <occupation>Mathematiker</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116900679</idno>
-               </person>
+            </person>
             <person xml:id="quetelet-lambert-adolphe">
                <persName>
                   <surname>Quetelet</surname>
@@ -13750,7 +13785,7 @@
                <occupation>Statistiker</occupation>
                <occupation>Astronom</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118743171</idno>
-               </person>
+            </person>
             <person xml:id="redtenbacher-ludwig">
                <persName>
                   <surname>Redtenbacher</surname>
@@ -14205,7 +14240,7 @@
                <occupation>Lithograf</occupation>
                <occupation>Mykologe</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/11667153X</idno>
-               </person>
+            </person>
             <person xml:id="humboldt-von-alexander-friedrich">
                <persName>
                   <surname>Humboldt</surname>
@@ -14229,7 +14264,7 @@
                <occupation>Geheimer Rat</occupation>
                <occupation>Gelehrter</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118554700</idno>
-               </person>
+            </person>
             <person xml:id="buch-leopold">
                <persName>
                   <surname>Buch</surname>
@@ -14248,7 +14283,7 @@
                <occupation>Paläontologe</occupation>
                <occupation>Schriftsteller</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/116817569</idno>
-               </person>
+            </person>
             <person xml:id="brown-robert">
                <persName>
                   <surname>Brown</surname>
