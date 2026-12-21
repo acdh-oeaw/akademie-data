@@ -10794,8 +10794,9 @@
                   <date when="1849-07-31">31.07.1849</date>
                   <placeName>Schäßburg</placeName>
                </death>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50509/</idno>
-               <idno type="paas">50509</idno>
+               <occupation>Historiker</occupation>
+               <occupation>Jurist</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/143202561</idno>
             </person>
             <person xml:id="lowenstern-isidor-e">
                <persName>
@@ -10806,9 +10807,8 @@
                   <date when="1810-07-02">1810</date>
                   <placeName>Wien</placeName>
                </birth>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50510/</idno>
-               <idno type="paas">50510</idno>
-            </person>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/120685396</idno>
+               </person>
             <person xml:id="marschall-von-bieberstein-august-friedrich">
                <persName>
                   <surname>Marschall von Bieberstein</surname>
@@ -10824,8 +10824,9 @@
                   <date when="1887-10-11">11.10.1887</date>
                   <placeName>Freiburg im Breisgau</placeName>
                </death>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50514/</idno>
-               <idno type="paas">50514</idno>
+               <occupation>Geheimer Rat</occupation>
+               <occupation>Jurist</occupation>
+               <idno subtype="GND" type="URL">https://d-nb.info/gnd/137363753</idno>
             </person>
             <person xml:id="paravey-charles-hippolyte">
                <persName>
@@ -10839,14 +10840,10 @@
                <death>
                   <date when="1871-07-02">1871</date>
                </death>
-               <occupation code="#3640" scheme="#apis_vocabularies/professiontype/"
-                  >Orientalist</occupation>
-               <occupation code="#3731" scheme="#apis_vocabularies/professiontype/"
-                  >Ingenieur</occupation>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50528/</idno>
+               <occupation>Orientalist</occupation>
+               <occupation>Ingenieur</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/104112824</idno>
-               <idno type="paas">50528</idno>
-            </person>
+               </person>
             <person xml:id="peutinger-conrad">
                <persName>
                   <surname>Peutinger</surname>
