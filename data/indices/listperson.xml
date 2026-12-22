@@ -10669,24 +10669,17 @@
                </persName>
                <birth>
                   <date when="1562-03-27">27.03.1562</date>
-               </birth>
+                  <placeName>Markdorf</placeName></birth>
                <death>
                   <date when="1625-01-29">29.01.1625</date>
-               </death>
-               <occupation code="#3632" scheme="#apis_vocabularies/professiontype/"
-                  >Historiker</occupation>
-               <occupation code="#3711" scheme="#apis_vocabularies/professiontype/">Katholischer
-                  Theologe</occupation>
-               <occupation code="#3765" scheme="#apis_vocabularies/professiontype/"
-                  >Dramatiker</occupation>
-               <occupation code="#4120" scheme="#apis_vocabularies/professiontype/"
-                  >Selbstverleger</occupation>
-               <occupation code="#4128" scheme="#apis_vocabularies/professiontype/"
-                  >Humanist</occupation>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50499/</idno>
+                  <placeName>Ingolstadt</placeName></death>
+               <occupation>Historiker</occupation>
+               <occupation>Theologe</occupation>
+               <occupation>Dramatiker</occupation>
+               <occupation>Selbstverleger</occupation>
+               <occupation>Humanist</occupation>
                <idno subtype="GND" type="URL">https://d-nb.info/gnd/118542087</idno>
-               <idno type="paas">50499</idno>
-            </person>
+               </person>
             <person xml:id="pez-bernhard">
                <persName>
                   <surname>Pez</surname>
@@ -10730,12 +10723,16 @@
                <persName>
                   <surname>Fröhlich</surname>
                   <forename>Theodor</forename>
+                  <addName>Dr. phil.</addName>
                </persName>
+               <birth>
+                  <date>um 1809</date>
+               </birth>
                <death>
                   <date when="1852-11-23">23.11.1852</date>
-               </death>
-               <idno type="URL">https://paas.acdh.oeaw.ac.at/entity/50492/</idno>
-               <idno type="paas">50492</idno>
+                  <placeName>Bamberg</placeName></death>
+               <occupation>Funktionär im kgl. Reichsarchiv</occupation>
+               <occupation>kgl. Archivsoffiziant </occupation>
             </person>
             <person xml:id="haccohen-ha-kohen-ha-kohen-josef-yosef">
                <persName>
